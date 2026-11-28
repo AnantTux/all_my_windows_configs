@@ -45,6 +45,11 @@ Git remote: `https://github.com/AnantTux/all_my_windows_configs.git` (`main`)
 | **qBittorrent** (`5.3.0`) | `%APPDATA%\qBittorrent\qBittorrent.ini` | `Windows/qBittorrent/qBittorrent.ini` | Client preferences & layout. |
 | **Obsidian** (`1.15.1`) | `D:\Obsidian\.obsidian\` | `Windows/Obsidian/` | `app.json`, `appearance.json`, `community-plugins.json`, `core-plugins.json`, `graph.json`. |
 | **Calibre** (`9.18.0`) | `%APPDATA%\calibre\` | `Windows/Calibre/` | Global/GUI/tweak/viewer/conversion configs. **`plugins/readest.json` excluded** (contains OAuth tokens). |
+| **OpenComic** (`2.0.0`) | `%APPDATA%\OpenComic\storage\` | `Windows/OpenComic/` | `config.json` & `shortcuts.json` (excludes reading history/cache). |
+| **CDisplayEx** (`1.10.x`) | `HKCU\Software\CDisplayEx\{Options,Shortcuts}` | `Windows/CDisplayEx/` | Viewer options & shortcuts registry exports. |
+| **Beetroot** (`1.6.7`) | `%APPDATA%\com.beetroot.desktop\` + `HKCU\Run\Beetroot` | Installed via `MNardit.Beetroot` | Clipboard manager; `clipboard.db` history intentionally excluded from Git. |
+| **LocalSend** (`1.18.2`) & **KeePassXC** (`2.8.0`) | `%APPDATA%\LocalSend\settings.json`, `%APPDATA%\KeePassXC\keepassxc.ini` | Installed via winget | Config files contain RSA/KeeShare private keys, so intentionally excluded from Git. |
+| **Readest** (`0.12.20`) | `%APPDATA%\com.bilingify.readest\` + Task `Readest_Runner` | Installed via `chrox.Readest` | Library/progress synced via `E-Book Collection` repo; `Readest_Runner` registered by `bootstrap\03-Setup-WSL-And-Tasks.ps1`. |
 | **Gemini / Antigravity Global Rules** | `~\.gemini\GEMINI.md` | `Windows/Gemini/GEMINI.md` | Global user rules for E-Book Collection & Readest synchronization. |
 
 ---
@@ -70,7 +75,7 @@ Git remote: `https://github.com/AnantTux/all_my_windows_configs.git` (`main`)
 ---
 
 ## 6. Intentionally Excluded (Security, Binaries, or Separate Repos)
-- **Credentials / Tokens / Browser Auth**: `calibre\plugins\readest.json` (OAuth JWTs), Zen Browser `logins.json`/`cookies.sqlite`/`key4.db`/`places.sqlite`, `.gemini\config\mcp_config.json`, `.claude.json`, `.bootdev.yaml`, KeePassXC databases.
+- **Credentials / Tokens / Browser Auth**: `calibre\plugins\readest.json` (OAuth JWTs), `LocalSend\settings.json` (TLS RSA private key), `KeePassXC\keepassxc.ini` (KeeShare private key), `com.beetroot.desktop\clipboard.db*` (clipboard history), Zen Browser `logins.json`/`cookies.sqlite`/`key4.db`/`places.sqlite`, `.gemini\config\mcp_config.json`, `.claude.json`, `.bootdev.yaml`, KeePassXC `.kdbx` databases.
 - **Third-Party Activation / Compiled Binaries**: `D:\Scripts\IAS.cmd`, `D:\Scripts\fix_minimize_issue\Fix_Stuck_Tooltip.exe`, `nvim-tools` LSP binaries, `VirtualBox VMs`, `D:\Software\Portable\WinXCorners.exe`.
 - **Separate Git Repositories**:
   - `C:\Users\kaura\Downloads\E-Book Collection` (`__Scripts__` & library repo)

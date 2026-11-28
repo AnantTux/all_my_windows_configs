@@ -163,6 +163,8 @@ foreach ($f in @('customize.py.json', 'global.py.json', 'gui.json', 'gui.py.json
     Map (Join-Path $roaming "calibre\$f") "Windows/Calibre/$f"
 }
 Map (Join-Path $roaming 'calibre\conversion\page_setup.py') 'Windows/Calibre/conversion/page_setup.py'
+Map (Join-Path $roaming 'OpenComic\storage\config.json') 'Windows/OpenComic/config.json'
+Map (Join-Path $roaming 'OpenComic\storage\shortcuts.json') 'Windows/OpenComic/shortcuts.json'
 
 # --- Custom Scripts (exclude IAS.cmd & compiled EXEs) ---
 Map (Join-Path $oneDriveDesktop 'Invoke-WindowsMaintenance.ps1') 'Windows/Scripts/Invoke-WindowsMaintenance.ps1'
@@ -219,6 +221,8 @@ $exportPaths = @(
     'Windows/K-Lite/HKCU_MPC-BE_Filters.reg',
     'Windows/K-Lite/HKCU_madshi.reg',
     'Windows/ShellExtensions/SageThumbs.reg',
+    'Windows/CDisplayEx/CDisplayEx_Options.reg',
+    'Windows/CDisplayEx/CDisplayEx_Shortcuts.reg',
     'Windows/VSCode/extensions.txt',
     'Windows/System/installed-apps.txt',
     'Windows/System/winget-packages.json',
@@ -245,6 +249,8 @@ if (-not $DryRun -and -not $SkipExports) {
         Export-RegKey 'HKCU\Software\MPC-BE Filters' 'Windows/K-Lite/HKCU_MPC-BE_Filters.reg'
         Export-RegKey 'HKCU\Software\madshi' 'Windows/K-Lite/HKCU_madshi.reg'
         Export-RegKey 'HKCU\Software\SageThumbs' 'Windows/ShellExtensions/SageThumbs.reg'
+        Export-RegKey 'HKCU\Software\CDisplayEx\Options' 'Windows/CDisplayEx/CDisplayEx_Options.reg'
+        Export-RegKey 'HKCU\Software\CDisplayEx\Shortcuts' 'Windows/CDisplayEx/CDisplayEx_Shortcuts.reg'
 
         # Open-Shell Settings-only export (skip MRU & ItemRanks history)
         $osTmp1 = Join-Path $tmpDir 'os1.reg'
@@ -317,7 +323,7 @@ if ($DryRun) {
     exit 0
 }
 
-foreach ($relative in ($exportPaths + @('.gitignore', 'sync-dotfiles.ps1', 'SYNC.md', 'RESTORE PATHS.txt', 'CONFIG_INVENTORY.md'))) {
+foreach ($relative in ($exportPaths + @('.gitignore', 'sync-dotfiles.ps1', 'SYNC.md', 'RESTORE PATHS.txt', 'CONFIG_INVENTORY.md', 'bootstrap/README.md', 'bootstrap/01-Install-Apps.ps1', 'bootstrap/02-Restore-Configs.ps1', 'bootstrap/03-Setup-WSL-And-Tasks.ps1'))) {
     if (Test-Path -LiteralPath (Join-Path $repo $relative) -PathType Leaf) { $stagePaths.Add($relative) }
 }
 foreach ($relative in ($stagePaths | Select-Object -Unique)) {
