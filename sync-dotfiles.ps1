@@ -323,7 +323,7 @@ if ($DryRun) {
     exit 0
 }
 
-foreach ($relative in ($exportPaths + @('.gitignore', 'sync-dotfiles.ps1', 'SYNC.md', 'RESTORE PATHS.txt', 'CONFIG_INVENTORY.md', 'bootstrap/README.md', 'bootstrap/01-Install-Apps.ps1', 'bootstrap/02-Restore-Configs.ps1', 'bootstrap/03-Setup-WSL-And-Tasks.ps1'))) {
+foreach ($relative in ($exportPaths + @('.gitignore', 'README.md', 'sync-dotfiles.ps1', 'SYNC.md', 'RESTORE PATHS.txt', 'CONFIG_INVENTORY.md', 'bootstrap/README.md', 'bootstrap/01-Install-Apps.ps1', 'bootstrap/02-Restore-Configs.ps1', 'bootstrap/03-Setup-WSL-And-Tasks.ps1'))) {
     if (Test-Path -LiteralPath (Join-Path $repo $relative) -PathType Leaf) { $stagePaths.Add($relative) }
 }
 foreach ($relative in ($stagePaths | Select-Object -Unique)) {
