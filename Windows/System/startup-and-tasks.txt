@@ -1,0 +1,56 @@
+=== Startup Folder Shortcuts ===
+Ollama.lnk -> C:\Users\kaura\AppData\Local\Programs\Ollama\ollama app.exe 
+Personal AutoHotkeys.lnk -> C:\Program Files\AutoHotkey\v2\AutoHotkey64.exe "D:\Scripts\AutoHotkey\Combined_shortcuts.ahk"
+Send to OneNote.lnk -> C:\Program Files\Microsoft Office\root\Office16\ONENOTEM.EXE /tsr
+WinXCorners.exe - Shortcut.lnk -> D:\Software\Portable\WinXCorners.exe 
+FxSound.lnk -> C:\Program Files\FxSound LLC\FxSound\FxSound.exe 
+
+=== HKCU Run ===
+
+OneDrive                                                 : "C:\Program Files\Microsoft OneDrive\OneDrive.exe" /background
+Discord                                                  : "C:\Users\kaura\AppData\Local\Discord\Update.exe" --processStart Discord.exe
+Microsoft.Lists                                          : C:\Program Files\Microsoft OneDrive\26.212.1029.0006\OneDrive.Sync.Service.exe
+Beetroot                                                 : C:\Program Files\Beetroot\beetroot.exe 
+AMDNoiseSuppression                                      : "C:\WINDOWS\system32\AMD\ANR\AMDNoiseSuppression.exe"
+IDMan                                                    : C:\Program Files (x86)\Internet Download Manager\IDMan.exe /onboot
+KeePassXC                                                : "C:\Program Files\KeePassXC\KeePassXC.exe"
+Docker Desktop                                           : C:\Users\kaura\AppData\Local\Programs\DockerDesktop\Docker Desktop.exe
+MicrosoftEdgeAutoLaunch_BAD67A575F70CDB260EBCD5B0A9064DF : "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --no-startup-window --win-session-start
+
+
+=== HKLM Run ===
+
+SecurityHealth                                RtkAudUService
+--------------                                --------------                                                            
+C:\WINDOWS\system32\SecurityHealthSystray.exe "C:\WINDOWS\System32\DriverStore\FileRepository\realtekservice.inf_amd64_…
+
+
+=== Non-Microsoft Scheduled Tasks ===
+
+TaskName                                                                                 TaskPath
+--------                                                                                 --------                       
+CreateExplorerShellUnelevatedTask                                                        \                              
+OneDrive Per-Machine Standalone Update Task                                              \                              
+OneDrive Reporting Task-S-1-5-21-1076164025-20594862-902075946-1001                      \                              
+OneDrive Startup Task-S-1-5-21-1076164025-20594862-902075946-1001                        \                              
+Readest_Runner                                                                           \                              
+StartCN                                                                                  \                              
+StartDVR                                                                                 \                              
+RunPlatformExperienceHelperOnUnlock                                                      \GoogleUserPEH\                
+RunPlatformExperienceHelper_Daily                                                        \GoogleUserPEH\                
+RunPlatformExperienceHelper_Metrics                                                      \GoogleUserPEH\                
+LenovoMachineFixUser_OOBE_AUTO_Notification                                              \Lenovo\                       
+Lenovo UDC Diagnostic Scan                                                               \Lenovo\UDC\                   
+Zen Background Update S-1-5-21-1076164025-20594862-902075946-1001 F0DC299D809B9700       \Mozilla\                      
+Zen Default Browser Agent F0DC299D809B9700                                               \Mozilla\                      
+Autorun for kaura                                                                        \PowerToys\                    
+ActionCenterDeferralTask-{6db72c1b-204a-41ac-bc7f-dbc4db4b8fa1}                          \SoftLanding\S-1-5-21-10761640…
+ActionCenterRefreshForExpirationTask-{aac1a477-225d-42b4-b777-608e9bd3ce99}              \SoftLanding\S-1-5-21-10761640…
+ActionCenterTriggerTask-128000000001627409-render-{8bffde2b-3fc9-42b7-a6d9-f8d9b3f4508d} \SoftLanding\S-1-5-21-10761640…
+SoftLandingCreativeManagementTask                                                        \SoftLanding\S-1-5-21-10761640…
+SoftLandingDeferralTask-{e86478d2-c544-4371-a281-ad80db57cb1c}                           \SoftLanding\S-1-5-21-10761640…
+SoftLandingRefreshForExpirationTask-{92261a96-86e9-4c40-84ae-e307ccae7430}               \SoftLanding\S-1-5-21-10761640…
+SoftLandingTriggerTask-128000000001615609-render-{aa43a5d6-cc71-4c0a-b9ca-e697e581f10d}  \SoftLanding\S-1-5-21-10761640…
+SoftLandingCreativeManagementTask                                                        \SoftLanding\S-1-5-21-10761640…
+
+

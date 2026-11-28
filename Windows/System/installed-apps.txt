@@ -1,0 +1,149 @@
+
+DisplayName                                                    DisplayVersion      Publisher                     InstallDate
+-----------                                                    --------------      ---------                     -----------
+7-Zip 26.06 (x64)                                              26.06               Igor Pavlov                   
+Alacritty                                                      0.17.0              Alacritty                     20260731
+AMD Chipset Software                                           8.09.28.1124        Advanced Micro Devices, Inc.  
+AMD DVR                                                        26.20.26320.1325    Advanced Micro Devices, Inc.  20261119
+AMD GPIO2 Driver                                               2.2.0.136           Advanced Micro Devices, Inc.  20261022
+AMD I2C Driver                                                 1.2.0.130           Advanced Micro Devices, Inc.  20261022
+AMD Install Manager                                            26.20.26320.1318    Advanced Micro Devices, Inc.  20261119
+AMD Interface Driver                                           2.0.0.29            Advanced Micro Devices, Inc.  20261022
+AMD MicroPEP Driver                                            1.0.47.0            Advanced Micro Devices, Inc.  20261022
+AMD PPM Provisioning File Driver                               8.0.0.59            Advanced Micro Devices, Inc.  20261022
+AMD PSP Driver                                                 5.40.0.0            Advanced Micro Devices, Inc.  20261022
+AMD Settings                                                   2026.1116.1328.2112 Advanced Micro Devices, Inc.  20261119
+AMD Software                                                   26.11.2             Advanced Micro Devices, Inc.  
+AMD WVR64                                                      26.20.26320.1324    Advanced Micro Devices, Inc.  20261119
+AMD_Chipset_Drivers                                            8.09.28.1124        Advanced Micro Devices, Inc.  20261022
+Android SDK Platform-Tools                                     37.0.3              Google LLC                    20261119
+Antigravity 2.35.2                                             2.35.2              Google                        
+AutoHotkey                                                     2.0.31              AutoHotkey Foundation LLC     
+bat                                                            0.26.1              David Peter                   20260802
+Beetroot                                                       1.6.7               beetroot                      
+Branding64                                                     1.00.0009           Advanced Micro Devices, Inc.  20261119
+calibre 64bit                                                  9.18.0              Kovid Goyal                   20261111
+CBX Shell                                                      4.6.2.0             T800 Productions              20260813
+Copilot                                                        158.0.4370.45       Microsoft Corporation         20261126
+delta                                                          0.20.1              Dan Davison                   20261102
+Discord                                                        1.0.9243            Discord Inc.                  20252608
+Docker Desktop                                                 4.99.0              Docker Inc.                   
+ExplorerPatcher                                                26100.9711.71.3     VALINET Solutions SRL         
+eza                                                            0.23.5              eza community                 20260802
+fastfetch                                                      2.71.0              fastfetch-cli                 20261119
+fd                                                             10.5.0              David Peter                   20260919
+File Pilot                                                     0.7.0               Voidstar                      
+fre:ac v1.1.7                                                  1.1.7                                             
+FxSound                                                        1.2.16.0            FxSound LLC                   20261102
+fzf                                                            0.75.0              Junegunn Choi                 20261119
+Git                                                            2.56.0.4            The Git Development Community 20261102
+Google Chrome                                                  158.0.8127.37       Google LLC                    20261125
+gsudo v2.6.1                                                   2.6.1               Gerardo Grignoli              20251012
+HandBrake 1.11.2                                               1.11.2                                            
+IntelliJ IDEA 2026.3                                           263.7307.200        JetBrains s.r.o.              
+Internet Download Manager                                      6.43.10             Tonec Inc.                    
+Java(TM) SE Development Kit 24.0.2 (64-bit)                    24.0.2.0            Oracle Corporation            20250731
+JetBrainsMono Nerd Font                                        3.3.0               DEVCOM                        20260731
+K-Lite Mega Codec Pack 20.2.0                                  20.2.0              KLCP                          20261119
+KeePassXC                                                      2.8.0               KeePassXC Team                20261102
+lazygit                                                        0.66.2              Jesse Duffield                20261119
+Lenovo Vantage Service                                         5.1.2609.9          Lenovo Group Ltd.             20260921
+LocalSend version 1.18.2                                       1.18.2              Tien Do Nam                   20260919
+Lua Language Server                                            3.18.2              LuaLS                         20260824
+Microsoft .NET Host - 10.0.15 (x64)                            80.60.61788         Microsoft Corporation         20261119
+Microsoft .NET Host - 8.0.34 (x64)                             64.136.61665        Microsoft Corporation         20261119
+Microsoft .NET Host FX Resolver - 10.0.15 (x64)                80.60.61788         Microsoft Corporation         20261119
+Microsoft .NET Host FX Resolver - 8.0.34 (x64)                 64.136.61665        Microsoft Corporation         20261119
+Microsoft .NET Runtime - 10.0.15 (x64)                         80.60.61788         Microsoft Corporation         20261119
+Microsoft .NET Runtime - 8.0.34 (x64)                          64.136.61665        Microsoft Corporation         20261119
+Microsoft Edge                                                 158.0.4370.45       Microsoft Corporation         20261126
+Microsoft Edge WebView2 Runtime                                158.0.4370.45       Microsoft Corporation         20261126
+Microsoft Office Home and Student 2021 - en-us                 16.0.20326.20318    Microsoft Corporation         
+Microsoft OneDrive                                             26.212.1029.0006    Microsoft Corporation         
+Microsoft Visual C++ 2008 Redistributable - x64 9.0.30729.4148 9.0.30729.4148      Microsoft Corporation         20250718
+Microsoft Visual C++ 2008 Redistributable - x86 9.0.30729.4148 9.0.30729.4148      Microsoft Corporation         20250718
+Microsoft Visual C++ 2010  x64 Redistributable - 10.0.40219    10.0.40219          Microsoft Corporation         20260314
+Microsoft Visual C++ 2010  x86 Redistributable - 10.0.40219    10.0.40219          Microsoft Corporation         20260314
+Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030   11.0.61030.0        Microsoft Corporation         
+Microsoft Visual C++ 2012 Redistributable (x86) - 11.0.61030   11.0.61030.0        Microsoft Corporation         
+Microsoft Visual C++ 2012 x64 Additional Runtime - 11.0.61030  11.0.61030          Microsoft Corporation         20250718
+Microsoft Visual C++ 2012 x64 Minimum Runtime - 11.0.61030     11.0.61030          Microsoft Corporation         20250718
+Microsoft Visual C++ 2012 x86 Additional Runtime - 11.0.61030  11.0.61030          Microsoft Corporation         20250718
+Microsoft Visual C++ 2012 x86 Minimum Runtime - 11.0.61030     11.0.61030          Microsoft Corporation         20250718
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.30501   12.0.30501.0        Microsoft Corporation         
+Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664   12.0.40664.0        Microsoft Corporation         
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.30501   12.0.30501.0        Microsoft Corporation         
+Microsoft Visual C++ 2013 Redistributable (x86) - 12.0.40664   12.0.40664.0        Microsoft Corporation         
+Microsoft Visual C++ 2013 x64 Additional Runtime - 12.0.40664  12.0.40664          Microsoft Corporation         20250718
+Microsoft Visual C++ 2013 x64 Minimum Runtime - 12.0.40664     12.0.40664          Microsoft Corporation         20250718
+Microsoft Visual C++ 2013 x86 Additional Runtime - 12.0.40664  12.0.40664          Microsoft Corporation         20250718
+Microsoft Visual C++ 2013 x86 Minimum Runtime - 12.0.40664     12.0.40664          Microsoft Corporation         20250718
+Microsoft Visual C++ 2022 X64 Additional Runtime - 14.52.37029 14.52.37029         Microsoft Corporation         20261119
+Microsoft Visual C++ 2022 X64 Minimum Runtime - 14.52.37029    14.52.37029         Microsoft Corporation         20261119
+Microsoft Visual C++ 2022 X86 Additional Runtime - 14.52.37029 14.52.37029         Microsoft Corporation         20261119
+Microsoft Visual C++ 2022 X86 Minimum Runtime - 14.52.37029    14.52.37029         Microsoft Corporation         20261119
+Microsoft Visual C++ v14 Redistributable (x64) - 14.52.37029   14.52.37029.0       Microsoft Corporation         
+Microsoft Visual C++ v14 Redistributable (x86) - 14.52.37029   14.52.37029.0       Microsoft Corporation         
+Microsoft Visual Studio Code (User)                            1.147.0             Microsoft Corporation         20261122
+Microsoft Windows Application Compatibility Fix Database                                                         
+Microsoft Windows Desktop Runtime - 10.0.15 (x64)              80.60.61788         Microsoft Corporation         20261119
+Microsoft Windows Desktop Runtime - 8.0.34 (x64)               64.136.61676        Microsoft Corporation         20261119
+Microsoft Windows Desktop Runtime - 8.0.34 (x64)               8.0.34.36622        Microsoft Corporation         
+Microsoft Windows Desktop Runtime 10.0.15 (x64)                10.0.15.50000       Microsoft Corporation         20261119
+Microsoft XNA Framework Redistributable 4.0 Refresh            4.0.30901.0         Microsoft Corporation         20250718
+Mozilla Maintenance Service                                    1.21.15b            Mozilla                       
+Mp3tag v3.37                                                   3.37                Florian Heidenreich           
+mutool                                                         1.23.0              Artifex Software              20260802
+MySQL Documents                                                8.0.46              Oracle Corporation            20260819
+MySQL Examples and Samples                                     8.0.46              Oracle Corporation            20260819
+MySQL Installer                                                1.6.16.0            Oracle Corporation            20260819
+MySQL Server 8.0                                               8.0.46              Oracle Corporation            20260819
+MySQL Server 8.4                                               8.4.9               Oracle Corporation            20260919
+MySQL Workbench                                                26.10.0.0           Oracle Corporation            20261102
+MySQL Workbench 8.0 CE                                         8.0.47              Oracle Corporation            20260819
+Neo Browser 2.0.9                                              2.0.9               iamneo.ai                     
+Neovim                                                         0.12.4              neovim.io                     20260731
+Ngrok                                                          3.3.1               ngrok, Inc.                   20260826
+Node.js                                                        26.13.1             Node.js Foundation            20261119
+Obsidian                                                       1.15.1              Obsidian                      
+Office 16 Click-to-Run Extensibility Component                 16.0.20326.20318    Microsoft Corporation         20261111
+Ollama version 0.40.16                                         0.40.16             Ollama                        20261110
+Open-Shell                                                     4.4.198             The Open-Shell Team           20260624
+OpenAL                                                                                                           
+OpenComic 2.0.0                                                2.0.0               Oleguer Llopart               
+Photos                                                         26.212.1029.0006    Microsoft Corporation         
+PowerToys (Preview)                                            0.102.3101.0        Microsoft Corporation         20261108
+PowerToys (Preview) x64                                        0.102.3101.0        Microsoft Corporation         20261108
+Python 3.13.17 (64-bit)                                        3.13.17150.0        Python Software Foundation    
+Python 3.13.17 Add to Path (64-bit)                            3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Core Interpreter (64-bit)                       3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Development Libraries (64-bit)                  3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Documentation (64-bit)                          3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Executables (64-bit)                            3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 pip Bootstrap (64-bit)                          3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Standard Library (64-bit)                       3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Tcl/Tk Support (64-bit)                         3.13.17150.0        Python Software Foundation    20261102
+Python 3.13.17 Test Suite (64-bit)                             3.13.17150.0        Python Software Foundation    20261102
+Python Launcher                                                3.13.4150.0         Python Software Foundation    20250605
+Python Launcher                                                3.15.2150.0         Python Software Foundation    20261119
+qBittorrent                                                    5.3.0               The qBittorrent project       
+Readest                                                        0.12.20             bilingify                     
+Revo Uninstaller Pro 5.5.2                                     5.5.2               VS Revo Group, Ltd.           20260919
+RipGrep MSVC                                                   15.2.0              BurntSushi                    20260802
+Safe Exam Browser                                              3.10.3.960          ETH Zürich                    
+Safe Exam Browser (x64)                                        3.10.3.960          ETH Zürich                    20261119
+SageThumbs 2.0.0.23                                            2.0.0.23            Cherubic Software             
+sd - search & displace                                         1.1.0               Gregory                       20260802
+SoulseekQt version 2026.4.30 (64-bit)                          2026.4.30 (64-bit)  Soulseek LLC                  20261102
+starship                                                       1.27.0              Starship Contributors         20261102
+SumatraPDF                                                     3.6.1               Krzysztof Kowalczyk           20261111
+Telegram Desktop                                               7.4.4               Telegram FZ-LLC               20261119
+VLC media player                                               3.0.24              VideoLAN                      
+Windows Subsystem for Linux                                    3.0.5.0             Microsoft Corporation         20261110
+Yazi                                                           26.9.1              sxyazi                        20260919
+Zellij                                                         0.46.0              Zellij Contributors           20261119
+Zen Browser (x64 en-US)                                        1.24.3b             Zen OSS Team                  
+Zig                                                            0.17.1              Zig Programming Language      20261119
+zoxide                                                         0.10.0              Ajeet D'Souza                 20260802
+
+

@@ -1,0 +1,684 @@
+{
+  "action-layout-toolbar": [
+    "Add Books",
+    "Edit Metadata",
+    null,
+    "Convert Books",
+    "View",
+    null,
+    "Store",
+    "Donate",
+    "Fetch News",
+    "Help",
+    null,
+    "Preferences",
+    "Remove Books",
+    "Choose Library",
+    "Save To Disk",
+    "Connect Share",
+    "Tweak ePub",
+    "Readest Sync"
+  ],
+  "action-layout-toolbar-device": [
+    "Add Books",
+    "Edit Metadata",
+    null,
+    "Convert Books",
+    "View",
+    "Send To Device",
+    null,
+    null,
+    "Location Manager",
+    null,
+    null,
+    "Fetch News",
+    "Save To Disk",
+    "Store",
+    "Connect Share",
+    null,
+    "Remove Books",
+    null,
+    "Help",
+    "Preferences",
+    "Readest Sync"
+  ],
+  "advanced search dialog current tab": 0,
+  "ask_to_manage_device": [
+    "3E08CAE5D37D7D70837EC19E4DB6E53F"
+  ],
+  "book_list_pin_splitter_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAEAAAACAAABAAAAAEYA/////wEAAAABAA=="
+  },
+  "bookshelf view visible": false,
+  "bookshelf_custom_background": {
+    "dark": [
+      64,
+      64,
+      64
+    ],
+    "dark_texture": null,
+    "light": [
+      255,
+      255,
+      255
+    ],
+    "light_texture": null
+  },
+  "bookshelf_custom_colors": {
+    "dark": {
+      "current_color": null,
+      "current_selected_color": null,
+      "divider_background_color": null,
+      "divider_line_color": null,
+      "divider_text_color": null,
+      "outline_color_for_dark_background": null,
+      "outline_color_for_light_background": null,
+      "selected_color": null,
+      "text_color_for_dark_background": null,
+      "text_color_for_light_background": null
+    },
+    "light": {
+      "current_color": null,
+      "current_selected_color": null,
+      "divider_background_color": null,
+      "divider_line_color": null,
+      "divider_text_color": null,
+      "outline_color_for_dark_background": null,
+      "outline_color_for_light_background": null,
+      "selected_color": null,
+      "text_color_for_dark_background": null,
+      "text_color_for_light_background": null
+    }
+  },
+  "bookshelf_emblem_position": "auto",
+  "bookshelf_font": {
+    "family": null,
+    "style": null
+  },
+  "cover_grid_background": {
+    "dark": [
+      45,
+      45,
+      45
+    ],
+    "dark_texture": null,
+    "light": [
+      80,
+      80,
+      80
+    ],
+    "light_texture": null,
+    "migrated": true
+  },
+  "custom_colors_for_color_dialog": [
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ],
+    [
+      255,
+      255,
+      255,
+      255
+    ]
+  ],
+  "default_author_link": null,
+  "emblem_style": "none",
+  "geometry-of-calibre_main_window_geometry": {
+    "frame_geometry": {
+      "height": 807,
+      "width": 1280,
+      "x": 0,
+      "y": -6
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 778,
+      "width": 1280,
+      "x": 0,
+      "y": 23
+    },
+    "maximized": true,
+    "normal_geometry": {
+      "height": 778,
+      "width": 1280,
+      "x": 0,
+      "y": 23
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAAA////+gAABP8AAAMgAAAAAAAAABcAAAT/AAADIAAAAAACAAAABQAAAAAAAAAAFwAABP8AAAMg"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-choose-icon-theme-dialog-geometry": {
+    "frame_geometry": {
+      "height": 724,
+      "width": 900,
+      "x": 170,
+      "y": 2
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 695,
+      "width": 900,
+      "x": 170,
+      "y": 31
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 695,
+      "width": 900,
+      "x": 170,
+      "y": 31
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAACqAAAAAgAABC0AAALVAAAAqgAAAB8AAAQtAAAC1QAAAAAAAAAABQAAAACqAAAAHwAABC0AAALV"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-create-virtual-library-dialog": {
+    "frame_geometry": {
+      "height": 539,
+      "width": 812,
+      "x": 224,
+      "y": 117
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 510,
+      "width": 812,
+      "x": 224,
+      "y": 146
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 510,
+      "width": 812,
+      "x": 224,
+      "y": 146
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAADgAAAAdQAABAsAAAKPAAAA4AAAAJIAAAQLAAACjwAAAAAAAAAABQAAAADgAAAAkgAABAsAAAKP"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-customize-palette-geometry": {
+    "frame_geometry": {
+      "height": 609,
+      "width": 826,
+      "x": 207,
+      "y": 59
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 580,
+      "width": 826,
+      "x": 207,
+      "y": 88
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 580,
+      "width": 826,
+      "x": 207,
+      "y": 88
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAADPAAAAOwAABAgAAAKbAAAAzwAAAFgAAAQIAAACmwAAAAAAAAAABQAAAADPAAAAWAAABAgAAAKb"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-duplicates-question-dialog-geometry": {
+    "frame_geometry": {
+      "height": 407,
+      "width": 512,
+      "x": 371,
+      "y": 157
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 378,
+      "width": 512,
+      "x": 371,
+      "y": 186
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 378,
+      "width": 512,
+      "x": 371,
+      "y": 186
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAFzAAAAnQAAA3IAAAIzAAABcwAAALoAAANyAAACMwAAAAAAAAAABQAAAAFzAAAAugAAA3IAAAIz"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-plugin config dialog:User interface action:Readest Sync": {
+    "frame_geometry": {
+      "height": 196,
+      "width": 382,
+      "x": 439,
+      "y": 289
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 167,
+      "width": 382,
+      "x": 439,
+      "y": 318
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 167,
+      "width": 382,
+      "x": 439,
+      "y": 318
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAG3AAABIQAAAzQAAAHkAAABtwAAAT4AAAM0AAAB5AAAAAAAAAAABQAAAAG3AAABPgAAAzQAAAHk"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-preferences dialog geometry": {
+    "frame_geometry": {
+      "height": 749,
+      "width": 930,
+      "x": 165,
+      "y": 0
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 720,
+      "width": 930,
+      "x": 165,
+      "y": 29
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 720,
+      "width": 930,
+      "x": 165,
+      "y": 29
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAClAAAAAAAABEYAAALsAAAApQAAAB0AAARGAAAC7AAAAAAAAAAABQAAAAClAAAAHQAABEYAAALs"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-quickview_dialog_geometry": {
+    "frame_geometry": {
+      "height": 295,
+      "width": 1061,
+      "x": 100,
+      "y": 227
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 266,
+      "width": 1061,
+      "x": 100,
+      "y": 256
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 266,
+      "width": 1061,
+      "x": 100,
+      "y": 256
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAABkAAAA4wAABIgAAAIJAAAAZAAAAQAAAASIAAACCQAAAAAAAAAABQAAAABkAAABAAAABIgAAAIJ"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "grid view visible": true,
+  "library_usage_stats": {
+    "C:/Users/kaura/Calibre Library": 116
+  },
+  "main_window_central_widget_state": {
+    "layout": "wide",
+    "narrow_desires": {
+      "book_details_height": 0.23042505592841164,
+      "cover_browser_width": 0.3495867768595041,
+      "quick_view_height": 0.25615212527964204,
+      "tag_browser_width": 0.24958677685950414
+    },
+    "narrow_visibility": {
+      "book_details": true,
+      "book_list": true,
+      "cover_browser": false,
+      "quick_view": false,
+      "tag_browser": true
+    },
+    "wide_desires": {
+      "book_details_width": 0.3,
+      "cover_browser_height": 0.28556593977154726,
+      "quick_view_height": 0.23779854620976115,
+      "tag_browser_width": 0.18828125
+    },
+    "wide_visibility": {
+      "book_details": true,
+      "book_list": true,
+      "cover_browser": false,
+      "quick_view": false,
+      "tag_browser": true
+    }
+  },
+  "previous_sort_order_BooksView": {
+    "authors": true,
+    "series": true,
+    "title": false
+  },
+  "quick_start_guide_added": true,
+  "quickview_dialog_books_table_widths": [
+    261,
+    261,
+    261
+  ],
+  "qv_open_at_shutdown": false,
+  "recently_used_libraries": [
+    "C:/Users/kaura/Calibre Library"
+  ],
+  "search bar visible": true,
+  "show_notes_in_tag_browser": false,
+  "tag browser search box visible": false,
+  "tag_browser_hide_empty_categories": false,
+  "tag_browser_show_counts": true,
+  "tags_browser_value_icons": {},
+  "tb_search_order": {
+    "0": 1,
+    "1": 2,
+    "2": 3,
+    "3": 4,
+    "4": 0
+  },
+  "windows_register_default_programs": "9.18.0"
+}

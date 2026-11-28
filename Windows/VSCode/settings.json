@@ -1,0 +1,33 @@
+{
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.runInTerminal": true,
+  "terminal.integrated.focusAfterRun": "terminal",
+  "editor.cursorBlinking": "smooth",
+  "editor.wordWrap": "on",
+  "workbench.iconTheme": "material-icon-theme",
+  "security.allowedUNCHosts": ["wsl.localhost"],
+  "editor.fontSize": 20,
+  "redhat.telemetry.enabled": true,
+  "git.openRepositoryInParentFolders": "never",
+  "liveServer.settings.AdvanceCustomBrowserCmdLine": "",
+  "liveServer.settings.CustomBrowser": "chrome:PrivateMode",
+
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+
+  "editor.lineNumbers": "relative",
+  "vim.useSystemClipboard": true,
+  "vim.insertModeKeyBindings": [
+    {
+      "before": ["j", "k"],
+      "after": ["<Esc>"]
+    }
+  ],
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  }
+}

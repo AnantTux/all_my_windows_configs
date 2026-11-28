@@ -1,0 +1,18 @@
+"Startup Commands
+
+set number  " This enables line numbers
+set nocompatible "Many Vim-specific features are disabled when it is running on compatible option
+set hidden "Without it, whenever you switch buffers and your current buffer is not saved, Vim will prompt you to save the file (you don't want that if you want to move quickly).
+set grepprg=rg\ --vimgrep\ --smart-case\ --follow "setup grepprg so that the :grep Vim command uses ripgrep.
+
+"Plugins (via VIM Plug)
+
+call plug#begin() 
+Plug 'junegunn/fzf.vim'
+Plug 'junegunn/fzf', { 'do': { -> fzf#install() } }
+call plug#end()
+
+
+"Shortcuts
+
+nnoremap <silent> <C-f> :Files<CR>

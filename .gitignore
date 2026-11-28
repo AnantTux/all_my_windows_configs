@@ -1,0 +1,6 @@
+*.sync-*.tmp
+*.tmp
+*.log
+Windows/Calibre/plugins/readest.json
+Windows/Scripts/IAS.cmd
+Windows/Scripts/**/*.exe

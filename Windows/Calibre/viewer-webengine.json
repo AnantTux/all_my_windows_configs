@@ -1,0 +1,377 @@
+{
+  "geometry-of-main_window_geometry": {
+    "frame_geometry": {
+      "height": 793,
+      "width": 1266,
+      "x": 7,
+      "y": 0
+    },
+    "full_screened": true,
+    "geometry": {
+      "height": 800,
+      "width": 1280,
+      "x": 0,
+      "y": 0
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 780,
+      "width": 1280,
+      "x": 7,
+      "y": 29
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAAAHAAAAAAAABPgAAAMYAAAABwAAAB0AAAUGAAADKAAAAAAABAAABQAAAAAAAAAAAAAABP8AAAMf"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Inc",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "geometry-of-viewer_image_popup_geometry": {
+    "frame_geometry": {
+      "height": 151,
+      "width": 823,
+      "x": 219,
+      "y": 284
+    },
+    "full_screened": false,
+    "geometry": {
+      "height": 122,
+      "width": 823,
+      "x": 219,
+      "y": 313
+    },
+    "maximized": false,
+    "normal_geometry": {
+      "height": 122,
+      "width": 823,
+      "x": 219,
+      "y": 313
+    },
+    "qt": {
+      "__class__": "bytearray",
+      "__value__": "AdnQywADAAAAAADbAAABHAAABBEAAAGyAAAA2wAAATkAAAQRAAABsgAAAAAAAAAABQAAAADbAAABOQAABBEAAAGy"
+    },
+    "screen": {
+      "depth": 32,
+      "device_pixel_ratio": 2.0,
+      "geometry_in_logical_pixels": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      },
+      "index_in_screens_list": 0,
+      "manufacturer": "Lenovo Group Limited",
+      "model": "",
+      "name": "\\\\.\\DISPLAY1",
+      "serial": "",
+      "size_in_logical_pixels": {
+        "height": 800,
+        "width": 1280
+      },
+      "virtual_geometry": {
+        "height": 800,
+        "width": 1280,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "local_storage": {
+    "simple_input_history_net_search_url": [
+      "https://google.com/search?q={q}"
+    ]
+  },
+  "lookup_location": "Google search",
+  "main_window_state": {
+    "__class__": "bytearray",
+    "__value__": "AAAA/wAAAAH9AAAAAgAAAAAAAAEAAAAC7PwCAAAAAvsAAAAQAHQAbwBjAC0AZABvAGMAawAAAAAA/////wAAAIYA////+wAAABYAcwBlAGEAcgBjAGgALQBkAG8AYwBrAAAAAAAAAALsAAAAsgD///8AAAABAAABZwAAAyD8AgAAAAT7AAAAFgBsAG8AbwBrAHUAcAAtAGQAbwBjAGsAAAAAAAAAAyAAAACXAP////sAAAAcAGIAbwBvAGsAbQBhAHIAawBzAC0AZABvAGMAawAAAAAA/////wAAAOYA////+wAAABwAaQBuAHMAcABlAGMAdABvAHIALQBkAG8AYwBrAAAAAAD/////AAAAEgD////7AAAAHgBoAGkAZwBoAGwAaQBnAGgAdABzAC0AZABvAGMAawAAAAAA/////wAAAM8A////AAAFAAAAAyAAAAAEAAAABAAAAAgAAAAI/AAAAAEAAAAAAAAAAQAAAB4AYQBjAHQAaQBvAG4AcwBfAHQAbwBvAGwAYgBhAHICAAAAAP////8AAAAAAAAAAA=="
+  },
+  "old_prefs_migrated": true,
+  "session_data": {
+    "base_font_size": 38,
+    "book_scrollbar": true,
+    "controls_footer": {
+      "left": "empty",
+      "middle": "empty",
+      "right": "progress"
+    },
+    "controls_help_shown_count": 2,
+    "current_color_scheme": "black",
+    "footer": {
+      "left": "menu-icon-on-hover",
+      "middle": "empty",
+      "right": "pos-book"
+    },
+    "gesture_overrides": {},
+    "header": {
+      "left": "empty",
+      "middle": "empty",
+      "right": "menu-icon-on-hover"
+    },
+    "left-margin": {
+      "left": "empty",
+      "middle": "empty",
+      "right": "empty"
+    },
+    "margin_bottom": 30,
+    "margin_left": 180,
+    "margin_right": 180,
+    "margin_top": 30,
+    "read_mode": "paged",
+    "right-margin": {
+      "left": "empty",
+      "middle": "empty",
+      "right": "empty"
+    },
+    "standalone_font_settings": {},
+    "standalone_misc_settings": {
+      "remember_window_geometry": true
+    },
+    "standalone_recently_opened": [
+      {
+        "authors": [
+          "jennibare"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\jennibare\\Each Other (38)\\Each Other - jennibare.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\jennibare\\Each Other (38)\\Each Other - jennibare.epub",
+        "timestamp": "2026-11-15T03:12:44.782Z",
+        "title": "Each Other"
+      },
+      {
+        "authors": [
+          "Joe Abercrombie"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\Joe Abercrombie\\Sharp Ends (440)\\Sharp Ends - Joe Abercrombie.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\Joe Abercrombie\\Sharp Ends (440)\\Sharp Ends - Joe Abercrombie.epub",
+        "timestamp": "2026-11-13T14:12:27.020Z",
+        "title": "Sharp Ends"
+      },
+      {
+        "authors": [
+          "Joe Abercrombie"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\Joe Abercrombie\\The Great Leveller (439)\\The Great Leveller - Joe Abercrombie.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\Joe Abercrombie\\The Great Leveller (439)\\The Great Leveller - Joe Abercrombie.epub",
+        "timestamp": "2026-11-13T13:27:14.232Z",
+        "title": "The Great Leveller"
+      },
+      {
+        "authors": [
+          "Alice Feeney"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\E-Book Collection\\Alice Feeney\\Rock Paper Scissors.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\E-Book Collection\\Alice Feeney\\Rock Paper Scissors.epub",
+        "timestamp": "2026-11-13T02:35:47.858Z",
+        "title": "Rock Paper Scissors"
+      },
+      {
+        "authors": [
+          "J. R. R. Tolkien"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\J. R. R. Tolkien\\The Hobbit (36)\\The Hobbit - J. R. R. Tolkien.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\J. R. R. Tolkien\\The Hobbit (36)\\The Hobbit - J. R. R. Tolkien.epub",
+        "timestamp": "2026-09-18T17:09:44.513Z",
+        "title": "The Hobbit"
+      },
+      {
+        "key": "C:\\Users\\kaura\\Downloads\\murderofrogerack0000agat_g7y3.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\murderofrogerack0000agat_g7y3.epub",
+        "timestamp": "2026-09-17T10:51:11.102Z",
+        "title": "murderofrogerack0000agat g7y3"
+      },
+      {
+        "authors": [
+          "Bernard Cornwell"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\The Winter King (The Warlord Chronicles Book 1) -- Cornwell, Bernard -- The Warlord Chronicles 1, 2010 -- Penguin Books, Limited -- isbn13 9780241955673 -- ce739842fce05557337dd4d902a04b2a -- Anna’s Archive.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\The Winter King (The Warlord Chronicles Book 1) -- Cornwell, Bernard -- The Warlord Chronicles 1, 2010 -- Penguin Books, Limited -- isbn13 9780241955673 -- ce739842fce05557337dd4d902a04b2a -- Anna’s Archive.epub",
+        "timestamp": "2026-09-17T09:48:36.932Z",
+        "title": "Warlord 01 - The Winter King"
+      },
+      {
+        "authors": [
+          "singNsong and BLACKBOX"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Omniscient Reader's Viewpoint [Yen Press] [Stick]\\Omniscient Reader's Viewpoint v01 [Yen Press] [Stick].epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Omniscient Reader's Viewpoint [Yen Press] [Stick]\\Omniscient Reader's Viewpoint v01 [Yen Press] [Stick].epub",
+        "timestamp": "2026-07-28T04:44:58.566Z",
+        "title": "Omniscient Reader’s Viewpoint, Vol. 1"
+      },
+      {
+        "authors": [
+          "singNsong and BLACKBOX"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Omniscient Reader's Viewpoint [Yen Press] [Stick]\\Omniscient Reader's Viewpoint v04 [Yen Press] [Stick].epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Omniscient Reader's Viewpoint [Yen Press] [Stick]\\Omniscient Reader's Viewpoint v04 [Yen Press] [Stick].epub",
+        "timestamp": "2026-07-23T04:14:54.759Z",
+        "title": "Omniscient Reader’s Viewpoint, Vol. 4"
+      },
+      {
+        "authors": [
+          "Blake Crouch"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\Blake Crouch\\Dark Matter (37)\\Dark Matter - Blake Crouch.pdf",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\Blake Crouch\\Dark Matter (37)\\Dark Matter - Blake Crouch.pdf",
+        "timestamp": "2026-06-22T09:41:33.639Z",
+        "title": "Dark Matter"
+      },
+      {
+        "key": "C:\\Users\\kaura\\Downloads\\Abyss Rage\\Abyss Rage v02.cbr",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Abyss Rage\\Abyss Rage v02.cbr",
+        "timestamp": "2026-05-29T10:07:55.082Z",
+        "title": "Abyss Rage v02"
+      },
+      {
+        "authors": [
+          "Miya Kazuki"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Ascendance of a Bookworm [J-Novel Club] [Stick]\\Ascendance of a Bookworm Main Series\\Ascendance of a Bookworm - Part 1 Daughter of a Soldier v01 [J-Novel Club] [Stick] {r}.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Ascendance of a Bookworm [J-Novel Club] [Stick]\\Ascendance of a Bookworm Main Series\\Ascendance of a Bookworm - Part 1 Daughter of a Soldier v01 [J-Novel Club] [Stick] {r}.epub",
+        "timestamp": "2026-05-13T09:52:16.148Z",
+        "title": "Ascendance of a Bookworm: Part 1 Daughter of a Soldier Volume 1"
+      },
+      {
+        "authors": [
+          "J. R. R. Tolkien"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\The Lord of the Rings -- Tolkien, J R R -- The Lord of the Rings, 2009 -- HarperCollins -- f5ef95330325f1ae0e2a96c9bf80239b -- Anna’s Archive.mobi",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\The Lord of the Rings -- Tolkien, J R R -- The Lord of the Rings, 2009 -- HarperCollins -- f5ef95330325f1ae0e2a96c9bf80239b -- Anna’s Archive.mobi",
+        "timestamp": "2026-04-22T02:54:49.320Z",
+        "title": "The Lord of the Rings"
+      },
+      {
+        "authors": [
+          "Andrzej Sapkowski"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher series COMPLETE by Andrzej Sapkowski [1-8]\\The Witcher Saga - 01 - The Last Wish - Andrzej Sapkowski.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher series COMPLETE by Andrzej Sapkowski [1-8]\\The Witcher Saga - 01 - The Last Wish - Andrzej Sapkowski.epub",
+        "timestamp": "2026-04-22T02:53:08.462Z",
+        "title": "The Last Wish: Introducing The Witcher"
+      },
+      {
+        "authors": [
+          "Andrzej Sapkowski"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher Series\\Andrzej Sapkowski - The Last Wish Introducing The Witcher.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher Series\\Andrzej Sapkowski - The Last Wish Introducing The Witcher.epub",
+        "timestamp": "2026-04-22T02:51:10.467Z",
+        "title": "The Last Wish: Introducing The Witcher"
+      },
+      {
+        "authors": [
+          "Andrzej Sapkowski"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher Series\\Andrzej Sapkowski - Baptism of Fire (The Witcher).epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher Series\\Andrzej Sapkowski - Baptism of Fire (The Witcher).epub",
+        "timestamp": "2026-04-22T02:50:34.972Z",
+        "title": "Baptism of Fire (The Witcher)"
+      },
+      {
+        "authors": [
+          "J. R. R. Tolkien"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\The Hobbit_75 th Anniversay Edition) -- Tolkien J_ R_ R_; Christopher Tolkien; OverDrive, Inc -- New York, New York State, January 1938 -- isbn13 9780061917738 -- 05dce5e2a3ec4ccb5416bc331268ec29 -- Anna’s Arc (1).epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\The Hobbit_75 th Anniversay Edition) -- Tolkien J_ R_ R_; Christopher Tolkien; OverDrive, Inc -- New York, New York State, January 1938 -- isbn13 9780061917738 -- 05dce5e2a3ec4ccb5416bc331268ec29 -- Anna’s Arc (1).epub",
+        "timestamp": "2026-04-22T02:42:44.865Z",
+        "title": "The Hobbit"
+      },
+      {
+        "authors": [
+          "J. J. J. Tolkien"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\The Hobbit_ Enhanced Edition -- Tolkien, J_ J_ J_ -- 2012 -- Houghton Mifflin Harcourt -- b7be80b4c6ba6f0bf9caa371b5bd7afe -- Anna’s Archive.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\The Hobbit_ Enhanced Edition -- Tolkien, J_ J_ J_ -- 2012 -- Houghton Mifflin Harcourt -- b7be80b4c6ba6f0bf9caa371b5bd7afe -- Anna’s Archive.epub",
+        "timestamp": "2026-04-22T02:35:49.097Z",
+        "title": "The Hobbit: Enhanced Edition"
+      },
+      {
+        "authors": [
+          "Tolkien, J. R. R"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\Tolkien, J. R. R\\Tolkien, J. R. R - The Lord of the R (35)\\Tolkien, J. R. R - The Lord of - Tolkien, J. R. R.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\Tolkien, J. R. R\\Tolkien, J. R. R - The Lord of the R (35)\\Tolkien, J. R. R - The Lord of - Tolkien, J. R. R.epub",
+        "timestamp": "2026-04-21T17:11:11.014Z",
+        "title": "Tolkien, J. R. R - The Lord of the Rings [Trilogy Bundle]"
+      },
+      {
+        "authors": [
+          "Tolkien, J. R. R"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Compressed\\More Books\\Tolkien, J_ R_ R - The Lord of the Rings [Trilogy Bundle] -- Tolkien, J_ R_ R -- HarperCollins -- 1600d982d2ee275ecc3aa3a8cf763aa7 -- Anna’s Archive.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Compressed\\More Books\\Tolkien, J_ R_ R - The Lord of the Rings [Trilogy Bundle] -- Tolkien, J_ R_ R -- HarperCollins -- 1600d982d2ee275ecc3aa3a8cf763aa7 -- Anna’s Archive.epub",
+        "timestamp": "2026-04-21T17:09:13.887Z",
+        "title": "Tolkien, J. R. R - The Lord of the Rings [Trilogy Bundle]"
+      },
+      {
+        "authors": [
+          "Andrzej Sapkowski"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher series COMPLETE by Andrzej Sapkowski [1-8]\\01 - The Last Wish.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Compressed\\The Witcher series COMPLETE by Andrzej Sapkowski [1-8]\\01 - The Last Wish.epub",
+        "timestamp": "2026-04-21T17:08:57.488Z",
+        "title": "The Last Wish"
+      },
+      {
+        "authors": [
+          "Gu Zhen Ren"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Compressed\\More Books\\Reverend_Insanity.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Compressed\\More Books\\Reverend_Insanity.epub",
+        "timestamp": "2026-04-21T17:08:49.387Z",
+        "title": "Reverend Insanity"
+      },
+      {
+        "authors": [
+          "Tolkien, J. R. R"
+        ],
+        "key": "C:\\Users\\kaura\\Downloads\\Tolkien, J_ R_ R - The Lord of the Rings [Trilogy Bundle] -- Tolkien, J_ R_ R -- HarperCollins -- 1600d982d2ee275ecc3aa3a8cf763aa7 -- Anna’s Archive.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Downloads\\Tolkien, J_ R_ R - The Lord of the Rings [Trilogy Bundle] -- Tolkien, J_ R_ R -- HarperCollins -- 1600d982d2ee275ecc3aa3a8cf763aa7 -- Anna’s Archive.epub",
+        "timestamp": "2026-04-21T17:06:03.119Z",
+        "title": "Tolkien, J. R. R - The Lord of the Rings [Trilogy Bundle]"
+      },
+      {
+        "authors": [
+          "Brandon Sanderson"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\Brandon Sanderson\\Mistborn_ The Final Empire (34)\\Mistborn_ The Final Empire - Brandon Sanderson.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\Brandon Sanderson\\Mistborn_ The Final Empire (34)\\Mistborn_ The Final Empire - Brandon Sanderson.epub",
+        "timestamp": "2026-04-19T05:04:12.792Z",
+        "title": "Mistborn: The Final Empire"
+      },
+      {
+        "authors": [
+          "Miya Kazuki"
+        ],
+        "key": "C:\\Users\\kaura\\Calibre Library\\Miya Kazuki\\Ascendance of a Bookworm_ Part 1 Dau (33)\\Ascendance of a Bookworm_ Part - Miya Kazuki.epub",
+        "pathtoebook": "C:\\Users\\kaura\\Calibre Library\\Miya Kazuki\\Ascendance of a Bookworm_ Part 1 Dau (33)\\Ascendance of a Bookworm_ Part - Miya Kazuki.epub",
+        "timestamp": "2026-04-19T01:52:50.135Z",
+        "title": "Ascendance of a Bookworm: Part 1 Daughter of a Soldier Volume 1"
+      }
+    ]
+  }
+}

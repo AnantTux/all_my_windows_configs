@@ -3,88 +3,109 @@ CONFIG BACKUP RESTORE PATHS
 
 Backup folder:
 C:\Users\kaura\OneDrive\Desktop\my-config-backup
+GitHub remote:
+https://github.com/AnantTux/all_my_windows_configs.git
 
-HOW TO RESTORE A FILE
----------------------
+HOW TO RESTORE A FILE OR REGISTRY EXPORT
+----------------------------------------
 
 1. Close the application that uses the configuration.
 2. Make a copy of the current live file before replacing it.
-3. Open this backup folder and locate the file in the left column below.
-4. Copy it to the destination in the right column and allow Windows to replace the file.
+3. For file configs: copy from the backup folder to the destination path below.
+4. For `.reg` exports: double-click or run `reg import "<file.reg>"` (restart Explorer for ExplorerPatcher / Open-Shell / SageThumbs).
 5. Restart the application.
-
-You normally only need to restore the individual file that is broken.
 
 
 WINDOWS CONFIGURATIONS
 ----------------------
 
-Backup: Windows\Alacritty\alacritty.toml
-Paste at: C:\Users\kaura\AppData\Roaming\alacritty\alacritty.toml
+[Terminals, Shells & Editors]
+- Windows\Alacritty\alacritty.toml
+  -> C:\Users\kaura\AppData\Roaming\alacritty\alacritty.toml
+- Windows\Zellij\config.kdl & powershell-no-logo.cmd
+  -> C:\Users\kaura\AppData\Roaming\Zellij\config\
+- Windows\Windows Terminal\settings.json & wallpapers\
+  -> C:\Users\kaura\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\
+- Windows\Neovim\init.lua, lazy-lock.json, colors\vscode_black.lua, bin\zig-cc.cmd, templates\template.java
+  -> C:\Users\kaura\AppData\Local\nvim\
+  (Note: large LSP binaries live separately at C:\Users\kaura\AppData\Local\nvim-tools)
+- Windows\PowerShell\Microsoft.PowerShell_profile.ps1 & powershell.config.json
+  -> C:\Users\kaura\OneDrive\Documents\PowerShell\
+- Windows\PowerShell\WindowsPowerShell_profile.ps1
+  -> C:\Users\kaura\OneDrive\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
+- Windows\PowerShell\winget-tool-directories.txt
+  -> C:\Users\kaura\.config\powershell\winget-tool-directories.txt
+- Windows\Starship\starship.toml
+  -> C:\Users\kaura\.config\starship.toml
+- Windows\Git\.gitconfig
+  -> C:\Users\kaura\.gitconfig
+- Windows\Yazi\keymap.toml
+  -> C:\Users\kaura\AppData\Roaming\yazi\config\keymap.toml
+- Windows\VSCode\settings.json & keybindings.json
+  -> C:\Users\kaura\AppData\Roaming\Code\User\
+  (Restore extensions via: Get-Content Windows\VSCode\extensions.txt | ForEach-Object { code --install-extension $_ })
 
-Backup: Windows\Zellij\config.kdl and Windows\Zellij\powershell-no-logo.cmd
-Paste at: C:\Users\kaura\AppData\Roaming\Zellij\config\
+[Desktop, Shell & Window Customizations]
+- Windows\AutoHotkey\ (Combined_shortcuts.ahk, FindCopilot.ahk, BackUp_AutoHotKey.txt, VirtualDesktopAccessor.dll, ChatGPT AutoHotkey Utility v1.3.1)
+  -> D:\Scripts\AutoHotkey\
+- Windows\ExplorerPatcher\ExplorerPatcher_live.reg
+  -> reg import (HKCU\Software\ExplorerPatcher; restart Explorer)
+- Windows\Open-Shell\OpenShell_Settings_live.reg
+  -> reg import (HKCU\Software\OpenShell\StartMenu|ClassicExplorer|OpenShell\Settings)
+- Windows\Open-Shell\Pinned\startscreen.lnk
+  -> C:\Users\kaura\AppData\Roaming\OpenShell\Pinned\startscreen.lnk
+- Windows\WinXCorners\settings.ini
+  -> D:\Software\Portable\settings.ini
+- Windows\PowerToys\
+  -> C:\Users\kaura\AppData\Local\Microsoft\PowerToys\
+- Windows\ShellExtensions\SageThumbs.reg
+  -> reg import (HKCU\Software\SageThumbs)
 
-Backup: Windows\Neovim\init.lua
-Paste at: C:\Users\kaura\AppData\Local\nvim\init.lua
+[Applications, Readers, Browsers & Audio/Video]
+- Windows\FilePilot\FPilot-Config.json
+  -> C:\Users\kaura\AppData\Roaming\Voidstar\FilePilot\FPilot-Config.json
+- Windows\SumatraPDF\SumatraPDF-settings.txt
+  -> C:\Users\kaura\AppData\Local\SumatraPDF\SumatraPDF-settings.txt
+- Windows\ZenBrowser\customKeys.json, zen-themes.json, chrome\zen-themes.css
+  -> C:\Users\kaura\AppData\Roaming\zen\Profiles\or7jt2fi.Default (release)\
+- Windows\K-Lite\
+  -> Run Windows\K-Lite\restore_settings.bat (imports LAV, MPC-HC, MPC-BE Filters, madshi + AppData\MPC-HC)
+- Windows\FxSound\
+  -> C:\Users\kaura\AppData\Roaming\FxSound\
+- Windows\PeaceEQ\
+  -> C:\Users\kaura\OneDrive\Documents\Peace automatic configurations backup\
+- Windows\qBittorrent\qBittorrent.ini
+  -> C:\Users\kaura\AppData\Roaming\qBittorrent\qBittorrent.ini
+- Windows\Obsidian\
+  -> D:\Obsidian\.obsidian\
+- Windows\Calibre\
+  -> C:\Users\kaura\AppData\Roaming\calibre\
+- Windows\Gemini\GEMINI.md
+  -> C:\Users\kaura\.gemini\GEMINI.md
 
-Backup: Windows\Neovim\colors\vscode_black.lua
-Paste at: C:\Users\kaura\AppData\Local\nvim\colors\vscode_black.lua
-
-Neovim language-server dependency folder:
-C:\Users\kaura\AppData\Local\nvim-tools
-
-This folder contains clangd 22.1.0, portable Temurin Java 21, and Eclipse
-JDT LS 1.60.0. The configuration backup contains the Neovim settings, but
-the large downloaded language-server binaries are intentionally not duplicated.
-
-Backup: Windows\PowerShell\Microsoft.PowerShell_profile.ps1
-Paste at: C:\Users\kaura\OneDrive\Documents\PowerShell\Microsoft.PowerShell_profile.ps1
-
-Backup: Windows\PowerShell\WindowsPowerShell_profile.ps1
-Paste at: C:\Users\kaura\OneDrive\Documents\WindowsPowerShell\Microsoft.PowerShell_profile.ps1
-
-Backup: Windows\Starship\starship.toml
-Paste at: C:\Users\kaura\.config\starship.toml
-
-Backup: Windows\Git\.gitconfig
-Paste at: C:\Users\kaura\.gitconfig
-
-Backup: Windows\Yazi\keymap.toml
-Paste at: C:\Users\kaura\AppData\Roaming\yazi\config\keymap.toml
-Backup folder: Windows\AutoHotkey
-Paste its files into: D:\Scripts\AutoHotkey
-
-This includes Combined_shortcuts.ahk, VirtualDesktopAccessor.dll, and the
-ChatGPT AutoHotkey Utility folder. Keep the DLL beside Combined_shortcuts.ahk.
-
-Backup: Windows\Windows Terminal\settings.json
-Paste at: C:\Users\kaura\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json
-
-Backup folder: Windows\Windows Terminal\wallpapers
-Paste its files into: C:\Users\kaura\AppData\Local\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\wallpapers
+[Scripts & System Snapshots]
+- Windows\Scripts\Invoke-WindowsMaintenance.ps1, MAINTENANCE-USAGE.md, Reset-NetworkToDefaults.bat
+  -> C:\Users\kaura\OneDrive\Desktop\
+- Windows\Scripts\ (Enable_Clipboard_History_for_all_users.reg, Fix_PC_System_Services_Admin.bat, Installed app list.ps1, Restart_explorer.bat, safe_drive_organizer.py, fix_minimize_issue\)
+  -> D:\Scripts\
+- Windows\System\OOSU10.cfg
+  -> Load with O&O ShutUp10++ (archive also at E:\Settings\OOSU10.cfg)
+- Windows\System\winget-packages.json
+  -> winget import -i Windows\System\winget-packages.json
+- Windows\System\user-env-vars.json, installed-apps.txt, startup-and-tasks.txt
+  -> Reference snapshots for PATH, env vars, Startup shortcuts, and scheduled tasks (e.g., Readest_Runner)
 
 
 WSL / UBUNTU CONFIGURATIONS
 ---------------------------
 
-WSL files can be restored through File Explorer while Ubuntu is running.
-
-Backup: WSL\Ubuntu\home\ubuntu\.bashrc
-Paste at: \\wsl.localhost\Ubuntu\home\ubuntu\.bashrc
-
-Backup: WSL\Ubuntu\home\ubuntu\.config\starship.toml
-Paste at: \\wsl.localhost\Ubuntu\home\ubuntu\.config\starship.toml
-
-After restoring .bashrc, open Ubuntu and run:
-source ~/.bashrc
-
-
-REFERENCE DOCUMENTS
--------------------
-
-Documentation\alacrity and nvim configurations.txt
-Documentation\WSL utilities and configurations.txt
-
-The file all-config-files.patch.txt contains patch-style copies of every
-text configuration and records binary wallpaper files without changing them.
+- WSL\Ubuntu\etc\wsl.conf
+  -> \\wsl.localhost\Ubuntu\etc\wsl.conf
+- WSL\Ubuntu\home\ubuntu\.bashrc, .zshrc, .gitconfig, .profile
+  -> \\wsl.localhost\Ubuntu\home\ubuntu\
+- WSL\Ubuntu\home\ubuntu\.config\starship.toml
+  -> \\wsl.localhost\Ubuntu\home\ubuntu\.config\starship.toml
+- WSL\Ubuntu\home\ubuntu\.oh-my-zsh\custom\themes\neon-cyberpunk.zsh-theme
+  -> \\wsl.localhost\Ubuntu\home\ubuntu\.oh-my-zsh\custom\themes\neon-cyberpunk.zsh-theme
+- WSL\Linux_Scripts\
+  -> D:\Scripts\Linux_Scripts\

@@ -1,0 +1,41 @@
+{
+  "UserEnvironment": {
+    "IntelliJ IDEA": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.1.1\\bin",
+    "JAVA_HOME": "C:\\Program Files\\Java\\jdk-24",
+    "OneDrive": "C:\\Users\\kaura\\OneDrive",
+    "PNPM_HOME": "C:\\Users\\kaura\\AppData\\Local\\pnpm",
+    "PyCharm Community Edition": "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1\\bin;",
+    "TEMP": "C:\\Users\\kaura\\AppData\\Local\\Temp",
+    "TMP": "C:\\Users\\kaura\\AppData\\Local\\Temp",
+    "YAZI_FILE_ONE": "C:\\Program Files\\Git\\usr\\bin\\file.exe"
+  },
+  "UserPathEntries": [
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\Python\\Launcher\\",
+    "C:\\Users\\kaura\\.local\\bin",
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\",
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\Python\\Python313\\",
+    "C:\\Users\\kaura\\AppData\\Local\\pnpm\\bin",
+    "C:\\Users\\kaura\\AppData\\Local\\Microsoft\\WindowsApps",
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\Microsoft VS Code\\bin",
+    "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.2.6.1\\bin",
+    "C:\\ngrok\\ngrok-v3-stable-windows-amd64",
+    "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.2\\bin",
+    "C:\\Users\\kaura\\AppData\\Local\\Voidstar\\FilePilot",
+    "C:\\Program Files\\Neovim\\bin",
+    "C:\\Users\\kaura\\AppData\\Local\\Zellij",
+    "C:\\Users\\kaura\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ajeetdsouza.zoxide_Microsoft.Winget.Source_8wekyb3d8bbwe",
+    "C:\\Users\\kaura\\AppData\\Local\\Microsoft\\WinGet\\Links",
+    "C:\\cli_2.23.0_windows_amd64",
+    "C:\\Users\\kaura\\AppData\\Local\\Microsoft\\WinGet\\Packages\\LuaLS.lua-language-server_Microsoft.Winget.Source_8wekyb3d8bbwe\\bin",
+    "C:\\Users\\kaura\\apache-maven-3.9.8\\bin",
+    "C:\\Users\\kaura\\platform-tools",
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim",
+    "C:\\Users\\kaura\\AppData\\Local\\PowerToys\\DSCModules\\",
+    "C:\\Users\\kaura\\AppData\\Local\\PowerToys\\bin\\",
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\Ollama",
+    "C:\\Users\\kaura\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin",
+    "C:\\Users\\kaura\\AppData\\Roaming\\npm",
+    "C:\\Users\\kaura\\AppData\\Local\\Zellij\\",
+    "C:\\Users\\kaura\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Google.PlatformTools_Microsoft.Winget.Source_8wekyb3d8bbwe\\platform-tools"
+  ]
+}
