@@ -28,22 +28,28 @@ SetTimer(RememberActiveWindow, 200)
 ; Win + F opens Edge in InPrivate mode
 #f::Run("msedge.exe --inprivate")
 
-; Windows + Enter opens and focuses an Alacritty window
-#Enter::OpenAlacritty()
+; Windows + Enter opens and focuses an Alacritty window ($ forces keyboard hook)
+$#Enter::OpenAlacritty()
+
+; Ctrl + Alt + R reloads this script
+^!r::Reload()
 
 
 ; ============================================================
 ; WINDOW SHORTCUTS
 ; ============================================================
 
+; Guard against closing/maximizing the Desktop or Taskbar
+#HotIf IsUsableAppWindow(WinExist("A"))
 ; Alt + Shift + Q closes the active window
 !+q::WinClose("A")
 
 ; Alt + Shift + A toggles fullscreen
 !+a::Send("{F11}")
 
-; Alt + Shift + M maximizes the active window
-!+m::WinMaximize("A")
+; Alt + Shift + M toggles maximize / restore on the active window
+!+m::(WinGetMinMax("A") = 1) ? WinRestore("A") : WinMaximize("A")
+#HotIf
 
 ; Middle mouse button pastes (terminals use Ctrl+Shift+V)
 #HotIf WinActive("ahk_exe alacritty.exe")
@@ -402,6 +408,7 @@ EndDesktopTransition() {
 
 RememberActiveWindow(*) {
     global LastActiveWindowByDesktop, DesktopTransitionDepth
+    static lastSampledHwnd := 0
 
     ; Prevent a partially completed sample from resuming after a desktop switch.
     previousCritical := Critical("On")
@@ -410,10 +417,13 @@ RememberActiveWindow(*) {
             return
 
         hwnd := WinGetID("A")
+        if (hwnd = lastSampledHwnd)
+            return
 
         if !IsUsableAppWindow(hwnd)
             return
 
+        lastSampledHwnd := hwnd
         getCurrentProc := GetVDAProc("GetCurrentDesktopNumber")
         desktopNumber := DllCall(getCurrentProc, "Int")
 
