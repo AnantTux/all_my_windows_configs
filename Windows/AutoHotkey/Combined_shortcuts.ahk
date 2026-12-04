@@ -45,7 +45,10 @@ SetTimer(RememberActiveWindow, 200)
 ; Alt + Shift + M maximizes the active window
 !+m::WinMaximize("A")
 
-; Middle mouse button pastes
+; Middle mouse button pastes (terminals use Ctrl+Shift+V)
+#HotIf WinActive("ahk_exe alacritty.exe")
+MButton::Send("^+v")
+#HotIf
 MButton::Send("^v")
 
 
@@ -57,16 +60,11 @@ MButton::Send("^v")
 ; Missing desktops are created automatically
 ; ============================================================
 
-#1::SwitchToDesktop(1)
-#2::SwitchToDesktop(2)
-#3::SwitchToDesktop(3)
-#4::SwitchToDesktop(4)
-#5::SwitchToDesktop(5)
-#6::SwitchToDesktop(6)
-#7::SwitchToDesktop(7)
-#8::SwitchToDesktop(8)
-#9::SwitchToDesktop(9)
-#0::SwitchToDesktop(10)
+Loop 10 {
+    n := A_Index
+    key := (n = 10) ? "0" : String(n)
+    Hotkey("#" key, ((d, *) => SwitchToDesktop(d)).Bind(n))
+}
 
 ; Keep the standard shortcuts, but restore focus after switching
 ^#Left::SwitchRelativeDesktop(-1)
@@ -81,16 +79,11 @@ MButton::Send("^v")
 ; You remain on your current desktop
 ; ============================================================
 
-#+1::MoveActiveWindowToDesktop(1)
-#+2::MoveActiveWindowToDesktop(2)
-#+3::MoveActiveWindowToDesktop(3)
-#+4::MoveActiveWindowToDesktop(4)
-#+5::MoveActiveWindowToDesktop(5)
-#+6::MoveActiveWindowToDesktop(6)
-#+7::MoveActiveWindowToDesktop(7)
-#+8::MoveActiveWindowToDesktop(8)
-#+9::MoveActiveWindowToDesktop(9)
-#+0::MoveActiveWindowToDesktop(10)
+Loop 10 {
+    n := A_Index
+    key := (n = 10) ? "0" : String(n)
+    Hotkey("#+" key, ((d, *) => MoveActiveWindowToDesktop(d)).Bind(n))
+}
 
 
 ; ============================================================
@@ -176,7 +169,7 @@ WatchNotepadWindows(*) {
 OpenFilePilot() {
     ; Do not send Ctrl+N until the shortcut keys are released.
     KeyWait("e")
-    WaitForWinRelease()
+    WaitForKeys("LWin", "RWin")
 
     filePilotPath := EnvGet("LOCALAPPDATA") "\Voidstar\FilePilot\FPilot.exe"
 
@@ -252,42 +245,19 @@ HideParkedFilePilotWindows() {
 
 
 OpenAlacritty() {
-    ; Do not let the released shortcut keys reach the terminal once it gains focus.
-    KeyWait("Enter")
-    WaitForWinRelease()
-
     alacrittyWindow := LaunchAndFocusApp(
         "alacritty.exe",
         "ahk_exe alacritty.exe",
         false
     )
 
-    ; Alacritty can expose its window before its renderer and input surface are
-    ; ready. Retry activation only while it remains inactive.
-    if alacrittyWindow
-        SetTimer(ActivateAlacrittyWhenReady.Bind(alacrittyWindow), -180)
-}
+    ; Wait for Win/Enter release after launching so startup isn't delayed,
+    ; then give Alacritty one clean focus check once its surface is ready.
+    KeyWait("Enter")
+    WaitForKeys("LWin", "RWin")
 
-
-ActivateAlacrittyWhenReady(hwnd, attempt := 1) {
-    if !DllCall("User32\IsWindow", "Ptr", hwnd, "Int")
-        return false
-
-    ; Zellij may create its first tab after the outer Alacritty window has
-    ; initially reported itself active. Keep checking briefly and reactivate it
-    ; only if Windows has moved focus away during that startup window.
-    if !WinActive("ahk_id " hwnd)
-        ForceActivateWindow(hwnd)
-
-    ; The first Alacritty/Zellij launch after Windows starts can take longer
-    ; than the usual renderer startup. Keep the retry window short and bounded
-    ; while still restoring focus if startup briefly steals it.
-    if (attempt < 7) {
-        retryDelay := 120 + (attempt * 160)
-        SetTimer(ActivateAlacrittyWhenReady.Bind(hwnd, attempt + 1), -retryDelay)
-    }
-
-    return WinActive("ahk_id " hwnd) != 0
+    if (alacrittyWindow && !WinActive("ahk_id " alacrittyWindow))
+        SetTimer(() => ForceActivateWindow(alacrittyWindow), -180)
 }
 
 LaunchAndFocusApp(command, windowSelector, reuseExisting := false) {
@@ -314,7 +284,7 @@ LaunchAndFocusApp(command, windowSelector, reuseExisting := false) {
             "The application could not be opened:`n`n" error.Message,
             "Application shortcut"
         )
-        return
+        return 0
     }
 
     newWindow := WaitForNewWindow(windowSelector, existingWindows, 8000)
@@ -394,21 +364,12 @@ ForceActivateWindow(hwnd) {
         return false
 
     try {
-        if (WinGetMinMax("ahk_id " hwnd) = -1)
-            WinRestore("ahk_id " hwnd)
-
+        ; AHK v2 WinActivate automatically restores minimized windows and
+        ; applies #WinActivateForce with built-in foreground retries.
         WinShow("ahk_id " hwnd)
         WinActivate("ahk_id " hwnd)
         DllCall("User32\SetForegroundWindow", "Ptr", hwnd)
-
-        if WinWaitActive("ahk_id " hwnd, , 1)
-            return true
-
-        Sleep(80)
-        WinActivate("ahk_id " hwnd)
-        DllCall("User32\SetForegroundWindow", "Ptr", hwnd)
-
-        return WinWaitActive("ahk_id " hwnd, , 1) != 0
+        return WinWaitActive("ahk_id " hwnd, , 0.5) != 0
     } catch {
         return false
     }
@@ -435,7 +396,7 @@ BeginDesktopTransition() {
 
 EndDesktopTransition() {
     global DesktopTransitionDepth
-    DesktopTransitionDepth -= 1
+    DesktopTransitionDepth := Max(0, DesktopTransitionDepth - 1)
 }
 
 
@@ -606,7 +567,7 @@ SwitchToDesktop(targetDesktop) {
         if (desktopCount < 1)
             throw Error("Could not read the virtual desktops.")
 
-        WaitForWinRelease()
+        WaitForKeys("LWin", "RWin")
 
         EnsureDesktopCount(targetDesktop, desktopCount)
 
@@ -642,7 +603,7 @@ SwitchRelativeDesktop(direction) {
         currentDesktop := DllCall(getCurrentProc, "Int")
         targetDesktop := currentDesktop + direction
 
-        WaitForCtrlWinRelease()
+        WaitForKeys("LWin", "RWin", "LControl", "RControl")
 
         if (targetDesktop < 0 || targetDesktop >= desktopCount)
             return
@@ -686,7 +647,7 @@ MoveActiveWindowToDesktop(targetDesktop, followWindow := false) {
         if (desktopCount < 1 || originalDesktop < 0)
             throw Error("Could not read the virtual desktops.")
 
-        WaitForWinAndShiftRelease()
+        WaitForKeys("LWin", "RWin", "LShift", "RShift")
         createdDesktops := EnsureDesktopCount(targetDesktop, desktopCount)
 
         targetIndex := targetDesktop - 1
@@ -789,7 +750,7 @@ GetVDAProc(functionName) {
 GoogleSelectedTextInZenPrivate() {
     ; Do not copy while the Alt+Shift+G shortcut modifiers are still down.
     KeyWait("g")
-    WaitForAltShiftRelease()
+    WaitForKeys("LAlt", "RAlt", "LShift", "RShift")
 
     savedClipboard := ClipboardAll()
     A_Clipboard := ""
@@ -900,33 +861,9 @@ UriEncode(text) {
 ; HELPER FUNCTIONS
 ; ============================================================
 
-WaitForWinRelease() {
-    KeyWait("LWin")
-    KeyWait("RWin")
-}
-
-
-WaitForCtrlWinRelease() {
-    KeyWait("LWin")
-    KeyWait("RWin")
-    KeyWait("LControl")
-    KeyWait("RControl")
-}
-
-
-WaitForAltShiftRelease() {
-    KeyWait("LAlt")
-    KeyWait("RAlt")
-    KeyWait("LShift")
-    KeyWait("RShift")
-}
-
-
-WaitForWinAndShiftRelease() {
-    KeyWait("LWin")
-    KeyWait("RWin")
-    KeyWait("LShift")
-    KeyWait("RShift")
+WaitForKeys(keys*) {
+    for key in keys
+        KeyWait(key)
 }
 
 
