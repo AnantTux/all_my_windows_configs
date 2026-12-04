@@ -1,4 +1,4 @@
-# Personal commands
+﻿# Personal commands
 Set-Alias lvim 'C:\Users\kaura\.local\bin\lvim.ps1'
 
 # UTF-8 output for modern command-line tools.
@@ -145,6 +145,11 @@ function ff {
     if ($selection) {
         nvim $selection
     }
+}
+
+# Restore blinking beam cursor before every prompt (after Neovim/Zellij/ConPTY resets)
+function Invoke-Starship-PreCommand {
+    [Console]::Write("`e[5 q")
 }
 
 Invoke-Expression (&starship init powershell)

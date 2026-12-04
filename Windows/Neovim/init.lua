@@ -691,6 +691,13 @@ vim.api.nvim_create_autocmd("TextYankPost", {
   end,
 })
 
+-- Restore blinking beam cursor when exiting or suspending Neovim.
+vim.api.nvim_create_autocmd({ "VimLeave", "VimSuspend" }, {
+  callback = function()
+    vim.opt.guicursor = "a:ver25-blinkon1"
+  end,
+})
+
 -- Make Neovim's background transparent so any terminal's background shows through.
 -- This is applied once at startup and re-applied after every :colorscheme change,
 -- because colorscheme files and plugins can re-add backgrounds at any time.
