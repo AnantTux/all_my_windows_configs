@@ -4,6 +4,9 @@ Set-Alias lvim 'C:\Users\kaura\.local\bin\lvim.ps1'
 # UTF-8 output for modern command-line tools.
 $OutputEncoding = [System.Text.UTF8Encoding]::new()
 [Console]::OutputEncoding = [System.Text.UTF8Encoding]::new()
+if ([Environment]::UserInteractive -and -not [Console]::IsOutputRedirected) {
+    [Console]::Write("`e[5 q")
+}
 $env:COLORTERM = "truecolor"
 Remove-Item Env:NO_COLOR -ErrorAction SilentlyContinue
 $env:STARSHIP_CONFIG = Join-Path $env:USERPROFILE '.config\starship.toml'
@@ -154,4 +157,4 @@ function Invoke-Starship-PreCommand {
 
 Invoke-Expression (&starship init powershell)
 
-function zellij { & "C:\Users\kaura\AppData\Local\Zellij\zellij.exe" options --default-shell powershell.exe $args }
+function zellij { & "C:\Users\kaura\AppData\Local\Zellij\zellij.exe" @args }

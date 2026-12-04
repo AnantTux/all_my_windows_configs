@@ -28,14 +28,14 @@ size = 11.5
 offset = { x = 0, y = 1 }
 
 [terminal.shell]
-program = "C:/Users/kaura/AppData/Local/Zellij/zellij.exe"
-args = []
+program = "pwsh.exe"
+args = ["-NoLogo"]
 
 [cursor]
 style = { shape = "Beam", blinking = "On" }
 blink_interval = 550
 blink_timeout = 0
-unfocused_hollow = true
+unfocused_hollow = false
 thickness = 0.18
 
 [selection]
